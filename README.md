@@ -1,8 +1,8 @@
 <div align="center">
 
-# Abhishek — Developer Portfolio
+# Abhishek — Portfolio
 
-### Full-Stack Development · Generative AI · Software Engineering
+### Full-Stack Development · AI Engineer · Software Engineering
 
 A minimal, responsive developer portfolio showcasing my projects,
 technical expertise, and journey as a Computer Science Engineering student.
