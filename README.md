@@ -2,15 +2,6 @@
 
 ### Full-Stack Development · AI Engineer · Software Engineering
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-A minimal, responsive developer portfolio showcasing my projects,
-technical expertise, and journey as a Computer Science Engineering student.
-
-## React Compiler
-<br />
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
@@ -18,13 +9,6 @@ The React Compiler is not enabled on this template because of its impact on dev 
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
 
 <br />
-
-[GitHub](https://github.com/Abhishek-2973) ·
-[Contact](mailto:abhishek29730@gmail.com)
-
-</div>
-
----
 
 ## Overview
 
