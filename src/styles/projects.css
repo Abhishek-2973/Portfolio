@@ -1,0 +1,151 @@
+.project-list {
+  border-top: 1px solid var(--border);
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 230px 52px;
+  gap: 25px;
+  align-items: start;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--border);
+  transition: color var(--transition);
+}
+
+.project-number {
+  padding-top: 8px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+.project-info h3 {
+  font-size: clamp(28px, 3.4vw, 43px);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.project-info p {
+  max-width: 530px;
+  font-size: 16px;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+.project-category {
+  color: var(--muted);
+  font-size: 14px;
+  padding-top: 10px;
+}
+
+.project-arrow {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  transition:
+    color var(--transition),
+    background var(--transition),
+    transform var(--transition);
+}
+
+.project-row:hover .project-arrow {
+  background: var(--text);
+  color: white;
+  transform: translate(3px, -3px);
+}
+
+.project-row:hover h3 {
+  color: var(--accent);
+}
+
+.tag-list {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-list span {
+  font-family: var(--mono);
+  color: var(--muted);
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-size: 11px;
+  background: transparent;
+}
+
+.project-back {
+  margin-bottom: 50px;
+}
+
+.project-preview {
+  background: var(--surface-muted);
+  padding: 70px 8%;
+  margin: 65px 0;
+  border-radius: var(--radius-large);
+}
+
+.project-preview > div {
+  max-width: 740px;
+  margin-inline: auto;
+}
+
+.project-image {
+  width: 100%;
+  max-height: 700px;
+  object-fit: contain;
+  margin-bottom: 40px;
+  border-radius: var(--radius);
+}
+
+.case-row {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 45px;
+  padding: 42px 0;
+  border-top: 1px solid var(--border);
+}
+
+.case-row h2 {
+  font-size: 28px;
+}
+
+.case-row p,
+.case-row li {
+  color: var(--muted);
+  line-height: 1.85;
+  font-size: 18px;
+}
+
+.case-row ul {
+  padding-left: 20px;
+}
+
+.case-row .tag-list {
+  margin-top: 0;
+}
+
+.next-project {
+  padding-top: 45px;
+  margin-top: 55px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.next-project h2 {
+  font-size: clamp(35px, 6vw, 65px);
+}
+
+.next-project svg {
+  transition: transform var(--transition);
+}
+
+.next-project:hover svg {
+  transform: translateX(7px);
+}

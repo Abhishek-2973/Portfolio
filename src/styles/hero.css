@@ -1,0 +1,109 @@
+.hero {
+  padding-top: 45px;
+  padding-bottom: 115px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.availability i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4f725b;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  align-items: center;
+  gap: 75px;
+  margin-top: 85px;
+}
+
+.hero-role {
+  font-size: 16px;
+  color: var(--muted);
+  margin-bottom: 13px;
+}
+
+.hero-content h1 {
+  font-size: clamp(72px, 8.1vw, 116px);
+  letter-spacing: -0.085em;
+  line-height: 0.99;
+  font-weight: 600;
+}
+
+.hero-content h2 {
+  font-size: clamp(26px, 2.75vw, 39px);
+  line-height: 1.22;
+  max-width: 620px;
+  margin-top: 27px;
+  font-weight: 500;
+}
+
+.hero-description {
+  margin-top: 22px;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 535px;
+}
+
+.hero-content .action-row {
+  margin-top: 34px;
+}
+
+.hero-socials {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  color: var(--muted);
+}
+
+.hero-showcase {
+  min-width: 0;
+}
+
+.showcase-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-family: var(--mono);
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.showcase-link {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.showcase-link svg {
+  transition: transform var(--transition);
+}
+
+.showcase-link:hover svg {
+  transform: translate(3px, -3px);
+}

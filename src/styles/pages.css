@@ -1,0 +1,137 @@
+.page-section {
+  padding-top: 90px;
+  padding-bottom: 115px;
+}
+
+.page-title {
+  font-size: clamp(60px, 8vw, 112px);
+  letter-spacing: -0.075em;
+  margin-bottom: 25px;
+}
+
+.page-intro {
+  font-size: clamp(19px, 2vw, 25px);
+  line-height: 1.55;
+  max-width: 720px;
+  margin-bottom: 40px;
+}
+
+.page-section .project-list {
+  margin-top: 75px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 80px;
+  margin-top: 70px;
+}
+
+.about-sidebar {
+  border-top: 1px solid var(--border);
+  padding-top: 25px;
+}
+
+.about-sidebar h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.about-sidebar p {
+  margin-bottom: 5px;
+}
+
+.about-sidebar .text-link {
+  margin-top: 20px;
+}
+
+.portrait {
+  width: 100%;
+  max-width: 310px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 25px;
+}
+
+.about-copy p {
+  font-size: clamp(18px, 2vw, 23px);
+  margin-bottom: 25px;
+  line-height: 1.75;
+  letter-spacing: -0.015em;
+}
+
+.background-section {
+  margin-top: 110px;
+}
+
+.background-section > h2 {
+  margin-bottom: 40px;
+}
+
+.background-row {
+  border-top: 1px solid var(--border);
+  padding: 30px 0;
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  gap: 40px;
+}
+
+.background-row > span {
+  font-family: var(--mono);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.background-row h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.background-row p {
+  margin-bottom: 3px;
+}
+
+.contact-page {
+  min-height: 75vh;
+}
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(21px, 4.5vw, 54px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  border-bottom: 1px solid var(--text);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  margin-bottom: 35px;
+}
+
+.contact-email:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.contact-list {
+  margin-top: 90px;
+  max-width: 800px;
+}
+
+.contact-list > div {
+  border-top: 1px solid var(--border);
+  padding: 22px 0;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-list > div > span {
+  color: var(--muted);
+}
+
+.contact-list strong {
+  font-weight: 500;
+}

@@ -1,29 +1,28 @@
-import React, {useEffect} from "react";
-import gsap from "gsap";
-import {ScrollTrigger, SplitText, ScrollSmoother} from "gsap/all"; 
+import { Routes, Route } from "react-router-dom";
 
-import Warp from './components/Warp/Warp'
+import Layout from "./components/layout/Layout";
 
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText);
+import Home from "./pages/Home";
+import Work from "./pages/Work";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import ProjectDetails from "./pages/ProjectDetails";
+import NotFound from "./pages/NotFound";
 
-
-const App = () => {
- useEffect(() => {
-  ScrollSmoother.create({
-    smooth: 3,
-    effects: true,
-    normalizeScroll: true,
-  });
-
-  ScrollTrigger.refresh();
- }, []);
-
-  return(
-    <>
-      <Warp/>
-    </>
-  )
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route
+          path="/work/:id"
+          element={<ProjectDetails />}
+        />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  );
 }
-
-export default App
-

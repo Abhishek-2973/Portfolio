@@ -1,0 +1,26 @@
+:root {
+  --background: #f8f8f6;
+  --surface: #ffffff;
+  --surface-muted: #efefec;
+
+  --text: #191a1c;
+  --muted: #626870;
+  --subtle: #72777e;
+
+  --accent: #294966;
+  --border: #dedfdd;
+
+  --font: "Instrument Sans", Arial, sans-serif;
+  --mono: "IBM Plex Mono", monospace;
+
+  --max-width: 1180px;
+
+  --radius-small: 6px;
+  --radius: 12px;
+  --radius-large: 20px;
+
+  --section-space: 112px;
+  --header-height: 80px;
+
+  --transition: 240ms ease;
+}

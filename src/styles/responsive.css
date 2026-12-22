@@ -1,0 +1,276 @@
+@media (max-width: 1050px) {
+  :root {
+    --section-space: 90px;
+  }
+
+  .hero-grid {
+    gap: 45px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(65px, 8.5vw, 96px);
+  }
+
+  .project-row {
+    grid-template-columns: 45px 1fr 165px 48px;
+    gap: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    margin-top: 65px;
+    gap: 65px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(78px, 13vw, 115px);
+  }
+
+  .hero-showcase {
+    max-width: 570px;
+  }
+
+  .hero {
+    padding-bottom: 85px;
+  }
+
+  .skill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    gap: 45px;
+  }
+
+  .project-row {
+    grid-template-columns: 42px 1fr 48px;
+  }
+
+  .project-category {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  :root {
+    --section-space: 72px;
+    --header-height: 68px;
+  }
+
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    padding: 8px;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 25px 5.5% 32px;
+    background: var(--background);
+    border-bottom: 1px solid var(--border);
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .navigation.open {
+    display: flex;
+  }
+
+  .nav-link {
+    font-size: 20px;
+  }
+
+  .hero {
+    padding-top: 30px;
+  }
+
+  .hero-meta {
+    font-size: 10px;
+  }
+
+  .hero-grid {
+    margin-top: 55px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(58px, 15vw, 90px);
+  }
+
+  .hero-content h2 {
+    font-size: 29px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+    margin-bottom: 35px;
+  }
+
+  .project-row {
+    grid-template-columns: 1fr 40px;
+    gap: 12px;
+    padding-block: 30px;
+  }
+
+  .project-number {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
+
+  .project-arrow {
+    width: 39px;
+    height: 39px;
+  }
+
+  .project-info p {
+    font-size: 15px;
+  }
+
+  .project-preview {
+    padding: 25px 15px;
+    margin-block: 45px;
+  }
+
+  .case-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-block: 30px;
+  }
+
+  .case-row p,
+  .case-row li {
+    font-size: 16px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 45px;
+  }
+
+  .page-section {
+    padding-top: 65px;
+    padding-bottom: 80px;
+  }
+
+  .page-title {
+    font-size: clamp(48px, 12vw, 78px);
+  }
+
+  .background-section {
+    margin-top: 75px;
+  }
+
+  .background-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-column {
+    min-height: 80px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-block: 35px;
+  }
+
+  .bars {
+    height: 185px;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h2 {
+    font-size: 26px;
+  }
+
+  .hero-meta {
+    letter-spacing: 0;
+  }
+
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-item {
+    padding-block: 25px;
+  }
+
+  .skill-item h3 {
+    margin-top: 15px;
+  }
+
+  .interview-preview,
+  .workflow-preview,
+  .sorting-preview {
+    padding: 18px;
+  }
+
+  .question-box {
+    min-height: 175px;
+  }
+
+  .question-box p {
+    font-size: 20px;
+  }
+
+  .button {
+    font-size: 13px;
+    padding-inline: 16px;
+  }
+
+  .hero-content .action-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contact-cta .action-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contact-list {
+    margin-top: 65px;
+  }
+
+  .contact-email {
+    gap: 6px;
+  }
+
+  .contact-email svg {
+    width: 18px;
+  }
+
+  .project-preview {
+    padding: 15px 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,67 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wordmark {
+  color: var(--text);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.075em;
+}
+
+.wordmark span,
+.hero-content h1 span {
+  color: var(--accent);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav-link {
+  font-size: 14px;
+  color: var(--muted);
+  transition: color var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text);
+}
+
+.nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+
+.header-resume {
+  padding: 9px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  transition: border-color var(--transition);
+}
+
+.header-resume:hover {
+  border-color: var(--text);
+}
+
+.menu-toggle {
+  display: none;
+}

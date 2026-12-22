@@ -1,0 +1,50 @@
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 40px;
+}
+
+.skill-item {
+  height: 100%;
+  padding: 32px 0 40px;
+  border-top: 1px solid var(--border);
+}
+
+.skill-number {
+  font-family: var(--mono);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.skill-item h3 {
+  margin-top: 25px;
+  margin-bottom: 14px;
+  font-size: 25px;
+}
+
+.skill-item p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.contact-cta h2 {
+  max-width: 900px;
+  font-size: clamp(45px, 7vw, 90px);
+  letter-spacing: -0.065em;
+  margin-bottom: 25px;
+}
+
+.contact-cta > p:not(.section-label) {
+  font-size: 18px;
+  line-height: 1.75;
+  max-width: 600px;
+}
+
+.contact-cta .action-row {
+  margin-top: 35px;
+  gap: 28px;
+}
+
+.contact-cta .text-link {
+  overflow-wrap: anywhere;
+}
